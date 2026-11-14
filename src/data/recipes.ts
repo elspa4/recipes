@@ -390,7 +390,7 @@ export const recipes: Recipe[] = [
   },
   {
     slug: 'garlic-butter-pizza',
-    name: 'Garlic Butter Pizza with Cashew Mozzarella',
+    name: 'Garlic Butter Pizza',
     category: 'Mains',
     blurb: 'Hand-tossed pizza with a garlic butter crust and dollops of homemade cashew mozzarella.',
     totalMinutes: 150,
