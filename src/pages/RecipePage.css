@@ -139,7 +139,8 @@
 .ingredient-group + .ingredient-group {
   margin-top: 18px;
 }
-.ingredient-group h3 {
+.ingredient-group h3,
+.step-group h3 {
   margin: 0 0 4px;
   font-family: var(--font-caps);
   font-size: 0.76rem;
@@ -189,6 +190,12 @@
   color: var(--ink);
 }
 
+.step-group + .step-group {
+  margin-top: 22px;
+}
+.step-group h3 {
+  margin-bottom: 12px;
+}
 .recipe-method ol {
   margin: 0;
   padding: 0;

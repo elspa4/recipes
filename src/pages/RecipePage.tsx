@@ -2,7 +2,7 @@ import { useEffect } from 'react'
 import { Link, useParams } from 'react-router'
 import { DragonArt } from '../components/Dragon'
 import { SPARKLE } from '../components/Starfield'
-import { recipes, type Recipe, type RecipeDetails } from '../data/recipes'
+import { recipes, type Recipe, type RecipeDetails, type StepGroup } from '../data/recipes'
 import { NotFound } from './NotFound'
 import './RecipePage.css'
 
@@ -177,17 +177,27 @@ function Notes({ notes }: { notes: string }) {
   )
 }
 
+/** The method as titled parts; a plain list of steps is one untitled part. */
+function stepGroups({ steps }: RecipeDetails): StepGroup[] {
+  return typeof steps[0] === 'string' ? [{ steps: steps as string[] }] : (steps as StepGroup[])
+}
+
 function Method({ details }: { details: RecipeDetails }) {
   return (
     <section className="recipe-method" aria-labelledby="method-heading">
       <h2 id="method-heading" className="recipe-section-title">
         Method
       </h2>
-      <ol>
-        {details.steps.map((step, i) => (
-          <li key={i}>{step}</li>
-        ))}
-      </ol>
+      {stepGroups(details).map((group, g) => (
+        <div key={group.title ?? g} className="step-group">
+          {group.title && <h3>{group.title}</h3>}
+          <ol>
+            {group.steps.map((step, i) => (
+              <li key={i}>{step}</li>
+            ))}
+          </ol>
+        </div>
+      ))}
     </section>
   )
 }

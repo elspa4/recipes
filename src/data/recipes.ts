@@ -18,13 +18,20 @@ export interface IngredientGroup {
 }
 
 /** The full recipe, shown on its page. Recipes without one show a "coming soon" page. */
+/** A titled part of the method (e.g. "The dough"); each part numbers its steps from 1. */
+export interface StepGroup {
+  title?: string
+  steps: string[]
+}
+
 export interface RecipeDetails {
   /** Omit for things like sauces that don't have servings. */
   serves?: number
   /** For recipes that yield pieces instead of servings, e.g. 12 egg bites. Shown as "Makes 12". */
   makes?: number
   ingredients: IngredientGroup[]
-  steps: string[]
+  /** Plain steps, or titled parts for recipes made in stages. */
+  steps: string[] | StepGroup[]
   notes?: string
 }
 
@@ -303,7 +310,7 @@ export const recipes: Recipe[] = [
         'Turn the heat off and season to taste with your sauces. Yeah, that’s it.',
       ],
       notes:
-        'Picture the scene. It’s a long day of work. You’re tired. You have no idea what to eat. You’re hungry.',
+        'Picture the scene. It’s a long day of work. You’re tired. You have no idea what to eat. You’re hungry. You ran out of microwavable meals last week. Enter, the easiest fried rice ever.',
     },
   },
   {
@@ -379,6 +386,96 @@ export const recipes: Recipe[] = [
         'Remove from the pan, and slice with a sushi knife.',
         'Top with your spicy mayo and unagi sauce.',
       ],
+    },
+  },
+  {
+    slug: 'garlic-butter-pizza',
+    name: 'Garlic Butter Pizza with Cashew Mozzarella',
+    category: 'Mains',
+    blurb: 'Hand-tossed pizza with a garlic butter crust and dollops of homemade cashew mozzarella.',
+    totalMinutes: 150,
+    photo: 'photos/garlic-butter-pizza.jpg',
+    tags: ['pizza', 'dough', 'homemade', 'mozzarella', 'cashew', 'cheese', 'garlic butter', 'italian'],
+    pdf: 'pdfs/garlic-butter-pizza.pdf',
+    details: {
+      ingredients: [
+        {
+          title: 'The dough',
+          items: [
+            { amount: '200 g', item: 'King Arthur bread flour' },
+            { amount: '½ cup', item: 'warm water' },
+            { amount: '½ tsp', item: 'sugar' },
+            { amount: '½ packet', item: 'active dry yeast (1 1/8 tsp)' },
+            { amount: '¾ tsp', item: 'table salt' },
+            { amount: '1 tsp', item: 'extra virgin olive oil, plus a little to oil the bowl' },
+          ],
+        },
+        {
+          title: 'Cashew mozzarella',
+          items: [
+            { amount: '¼ cup (35 g)', item: 'cashews' },
+            { amount: '1 tsp', item: 'lemon juice' },
+            { amount: '1 tsp', item: 'maple syrup' },
+            { amount: '2 tbsp (10 g)', item: 'nutritional yeast' },
+            { amount: '1 tbsp', item: 'agar agar powder' },
+            { amount: '2 tbsp (14 g)', item: 'tapioca starch' },
+            { amount: '1 tsp', item: 'salt' },
+            { amount: '1/3 cup (80 ml)', item: 'refined coconut oil, melted' },
+            { amount: '1½ cups (375 ml)', item: 'water' },
+          ],
+        },
+        {
+          title: 'The pizza',
+          items: [
+            { amount: '1 clove', item: 'garlic' },
+            { amount: '1 tbsp', item: "plant-based butter (recommend Miyoko's)" },
+            { item: 'Dried parsley' },
+            { item: 'Tomato sauce of choice' },
+            { item: 'Dried basil, oregano, thyme, and garlic powder, to season the sauce' },
+            { item: "Plant-based parmesan (I love Trader Joe's dairy-free shreds mixed with Panchezza grated cheese)" },
+          ],
+        },
+      ],
+      steps: [
+        {
+          title: 'The dough',
+          steps: [
+            'Activate the yeast: microwave ½ cup water for about 30 seconds, until it’s warm like a bath (around 105–110°F). Too hot will kill the yeast.',
+            'Add the yeast to the water, then add ½ tsp sugar right on top of the yeast.',
+            'While it sits, rub a little olive oil around another bowl, where the dough will rise.',
+            'Wait 5 minutes, or until a froth forms on top of the water. Stir any remaining yeast into the water.',
+            'Measure 200 g flour into a mixing bowl and add ¾ tsp salt.',
+            'Add the yeast-and-sugar water and 1 tsp olive oil.',
+            'Mixy mixy. Once it comes together, use your hands to knead the dough for about 1 minute.',
+            'Place the dough ball in the oiled bowl, cover with plastic, and let it rise for 1–2 hours. Make the mozzarella while you wait!',
+          ],
+        },
+        {
+          title: 'Cashew mozzarella',
+          steps: [
+            'Boil ¼ cup cashews for 15 minutes, then drain them and let them cool.',
+            'Blend the cashews with the lemon juice, maple syrup, nutritional yeast, agar agar, tapioca starch, salt, melted coconut oil, and 1½ cups water until smooth.',
+            'Pour into a saucepan over medium heat, stirring constantly until it thickens.',
+            'Pour into a container and refrigerate for at least 1 hour, until it’s a jiggly mass.',
+          ],
+        },
+        {
+          title: 'The pizza',
+          steps: [
+            'Preheat the oven to 450°F.',
+            'Mince 1 clove garlic very small. Melt 1 tbsp butter with the garlic, then stir in some dried parsley.',
+            'Toss your dough in the air to form a pizza shape.',
+            'Lightly brush some of the garlic butter over the toppings area of the pizza (not the crust yet, or it’ll burn). Save the rest.',
+            'Add your tomato sauce. I usually season it with basil, oregano, garlic powder, thyme, and so on.',
+            'Add a sprinkle of plant-based parmesan.',
+            'Add dollops of the mozzarella, about 1 inch across, and spread them slightly into a layer across the pizza with a fork.',
+            'Bake for 10–15 minutes, keeping an eye on the cheese and the crust. You want the cheese browned and the crust a nice golden brown; adjust the oven temperature if needed.',
+            'Take the pizza out and brush the crust with the remaining garlic butter.',
+          ],
+        },
+      ],
+      notes:
+        'Let’s be honest: vegan cheese is missing a critical piece, a protein called casein, which gives dairy cheese all its nice stretchy, stringy bits. This mozzarella tastes yummy and I really enjoyed the recipe, but it won’t give you that same cheesy mouthfeel. Still, it’s delicious, and I can eat a whole pizza myself.',
     },
   },
   // ── Coming soon: not written up yet (no details), so they show a "Coming Soon" badge ──
