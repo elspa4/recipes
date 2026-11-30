@@ -485,7 +485,9 @@ export const recipes: Recipe[] = [
     blurb:
       'A creamy coconut red curry with bamboo shoots, bell pepper and Thai chili, topped with crispy air-fried tofu.',
     totalMinutes: 40,
+    photo: 'photos/thai-red-curry-tofu.jpg',
     tags: ['curry', 'thai', 'tofu', 'coconut', 'spicy', 'rice', 'noodles', 'air fryer'],
+    pdf: 'pdfs/thai-red-curry-tofu.pdf',
     details: {
       serves: 3,
       ingredients: [
