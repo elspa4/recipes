@@ -489,7 +489,7 @@ export const recipes: Recipe[] = [
     tags: ['curry', 'thai', 'tofu', 'coconut', 'spicy', 'rice', 'noodles', 'air fryer'],
     pdf: 'pdfs/thai-red-curry-tofu.pdf',
     details: {
-      serves: 3,
+      serves: 2,
       ingredients: [
         {
           title: 'The curry',
@@ -512,11 +512,11 @@ export const recipes: Recipe[] = [
           title: 'Seasonings',
           items: [
             { amount: '1 tsp', item: 'vegetable stock concentrate (like Better Than Bouillon)' },
-            { amount: '1 tbsp', item: 'vegan oyster sauce' },
+            { amount: '2 tsp', item: 'vegan oyster sauce' },
             { amount: '1 tsp', item: 'vegan fish sauce' },
             { amount: '1 tsp', item: 'soy sauce' },
             { amount: '2 tsp', item: 'lemon juice' },
-            { amount: '1 tsp', item: 'sugar' },
+            { amount: '½ tsp', item: 'sugar' },
             { amount: '1 tsp', item: 'rice vinegar' },
             { amount: '¼ tsp', item: 'garlic salt' },
           ],
@@ -534,7 +534,7 @@ export const recipes: Recipe[] = [
         },
         {
           title: 'To serve',
-          items: [{ amount: '1 cup', item: 'jasmine rice (or 6 oz rice noodles)' }],
+          items: [{ amount: '¾ cup', item: 'jasmine rice (or 4 oz rice noodles)' }],
         },
       ],
       steps: [
@@ -546,7 +546,7 @@ export const recipes: Recipe[] = [
             'Chop 1 green Thai chili into thin slices. Make sure to take out all the seeds (they are crazy spicy). Add to the pan.',
             'After about 3–5 minutes of simmering, add the garlic to the pan and stir for 30 seconds.',
             'Add 2 tbsp red curry paste, 1–3 basil leaves, 1 tsp ginger paste, 1 tsp lemongrass paste, and ½ tbsp butter. Stir and bring to a sizzle so the flavors can develop, about 1 minute.',
-            'Add everything else: 1 can coconut milk, 1 tsp vegetable stock, 1 tbsp oyster sauce, 1 tsp fish sauce, 1 tsp soy sauce, 2 tsp lemon juice, 1 tsp sugar, 1 tsp rice vinegar, and ¼ tsp garlic salt. Simmer on low for about 10 minutes, then taste and adjust.',
+            'Add everything else: 1 can coconut milk, 1 tsp vegetable stock, 2 tsp oyster sauce, 1 tsp fish sauce, 1 tsp soy sauce, 2 tsp lemon juice, ½ tsp sugar, 1 tsp rice vinegar, and ¼ tsp garlic salt. Simmer on low for about 10 minutes, then taste and adjust.',
           ],
         },
         {
