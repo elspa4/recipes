@@ -478,6 +478,93 @@ export const recipes: Recipe[] = [
         'Let’s be honest: vegan cheese is missing a critical piece, a protein called casein, which gives dairy cheese all its nice stretchy, stringy bits. This mozzarella tastes yummy and I really enjoyed the recipe, but it won’t give you that same cheesy mouthfeel. Still, it’s delicious, and I can eat a whole pizza myself.',
     },
   },
+  {
+    slug: 'thai-red-curry-tofu',
+    name: 'Thai Red Curry with Tofu',
+    category: 'Mains',
+    blurb:
+      'A creamy coconut red curry with bamboo shoots, bell pepper and Thai chili, topped with crispy air-fried tofu.',
+    totalMinutes: 40,
+    photo: 'photos/thai-red-curry-tofu.jpg',
+    tags: ['curry', 'thai', 'tofu', 'coconut', 'spicy', 'rice', 'noodles', 'air fryer'],
+    pdf: 'pdfs/thai-red-curry-tofu.pdf',
+    details: {
+      serves: 2,
+      ingredients: [
+        {
+          title: 'The curry',
+          items: [
+            { amount: '1 tbsp', item: 'olive oil' },
+            { amount: '1', item: 'shallot' },
+            { amount: '½', item: 'red bell pepper' },
+            { amount: '4–6', item: 'bamboo shoots' },
+            { amount: '1', item: 'green Thai chili pepper' },
+            { amount: '2 cloves', item: 'garlic' },
+            { amount: '2 tbsp', item: 'Thai red curry paste' },
+            { amount: '1–3', item: 'basil leaves' },
+            { amount: '1 tsp', item: 'ginger paste' },
+            { amount: '1 tsp', item: 'lemongrass paste' },
+            { amount: '½ tbsp', item: "plant-based butter (recommend Miyoko's)" },
+            { amount: '1 can (13.5 oz)', item: 'coconut milk' },
+          ],
+        },
+        {
+          title: 'Seasonings',
+          items: [
+            { amount: '1 tsp', item: 'vegetable stock concentrate (like Better Than Bouillon)' },
+            { amount: '2 tsp', item: 'vegan oyster sauce' },
+            { amount: '1 tsp', item: 'vegan fish sauce' },
+            { amount: '1 tsp', item: 'soy sauce' },
+            { amount: '2 tsp', item: 'lemon juice' },
+            { amount: '½ tsp', item: 'sugar' },
+            { amount: '1 tsp', item: 'rice vinegar' },
+            { amount: '¼ tsp', item: 'garlic salt' },
+          ],
+        },
+        {
+          title: 'Crispy tofu',
+          items: [
+            { amount: '1 block (14 oz)', item: 'extra-firm tofu' },
+            { item: 'Salt, for the water' },
+            { amount: '1 tbsp', item: 'soy sauce' },
+            { item: 'Garlic salt and any other seasonings you like' },
+            { amount: '1 tbsp', item: 'cornstarch' },
+            { amount: '1 tbsp', item: 'olive oil' },
+          ],
+        },
+        {
+          title: 'To serve',
+          items: [{ amount: '¾ cup', item: 'jasmine rice (or 4 oz rice noodles)' }],
+        },
+      ],
+      steps: [
+        {
+          title: 'The curry',
+          steps: [
+            'Chop 1 shallot and ½ red bell pepper into long, thin slices. Add them to a pan over medium heat with 1 tbsp olive oil and 4–6 bamboo shoots, and let them start to simmer.',
+            'Dice 2 cloves of garlic.',
+            'Chop 1 green Thai chili into thin slices. Make sure to take out all the seeds (they are crazy spicy). Add to the pan.',
+            'After about 3–5 minutes of simmering, add the garlic to the pan and stir for 30 seconds.',
+            'Add 2 tbsp red curry paste, 1–3 basil leaves, 1 tsp ginger paste, 1 tsp lemongrass paste, and ½ tbsp butter. Stir and bring to a sizzle so the flavors can develop, about 1 minute.',
+            'Add everything else: 1 can coconut milk, 1 tsp vegetable stock, 2 tsp oyster sauce, 1 tsp fish sauce, 1 tsp soy sauce, 2 tsp lemon juice, ½ tsp sugar, 1 tsp rice vinegar, and ¼ tsp garlic salt. Simmer on low for about 10 minutes, then taste and adjust.',
+          ],
+        },
+        {
+          title: 'Crispy tofu',
+          steps: [
+            'Cube 1 block of tofu into blocks. Bring a pot of salted water to a boil, and add the tofu blocks for 5 minutes. Take out the blocks and let them drip dry on a rack.',
+            "Toss the tofu in 1 tbsp soy sauce and some seasonings. You won't need as much since you boiled it in salted water. Then toss in 1 tbsp cornstarch and 1 tbsp oil, and throw it in the air fryer at 400°F for about 15 minutes, shaking halfway through.",
+          ],
+        },
+        {
+          title: 'To serve',
+          steps: ['Serve the curry and tofu over jasmine rice or rice noodles.'],
+        },
+      ],
+      notes:
+        'The tofu takes the longest, so get the water boiling before you start the curry and everything will be ready at the same time.',
+    },
+  },
   // ── Coming soon: not written up yet (no details), so they show a "Coming Soon" badge ──
   {
     slug: 'oreo-chocolate-chip-cookies',
