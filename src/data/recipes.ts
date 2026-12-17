@@ -637,6 +637,7 @@ export const recipes: Recipe[] = [
       'A velvety blend of Yukon golds and sweet roasted garlic, topped with seared mushrooms, crispy bacon bits and a drizzle of truffle oil.',
     totalMinutes: 35,
     photo: 'photos/roasted-garlic-potato-soup.jpg',
+    pdf: 'pdfs/roasted-garlic-potato-soup.pdf',
     tags: ['soup', 'creamy', 'potato', 'roasted garlic', 'mushroom', 'bacon', 'truffle', 'blended', 'cozy'],
     details: {
       ingredients: [
