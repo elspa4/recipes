@@ -630,12 +630,50 @@ export const recipes: Recipe[] = [
     tags: ['ramen', 'noodles', 'spicy', 'soup', 'japanese'],
   },
   {
-    slug: 'creamy-potato-mushroom-soup',
-    name: 'Creamy Potato & Mushroom Soup',
+    slug: 'roasted-garlic-potato-soup',
+    name: 'Roasted Garlic Potato Soup',
     category: 'Soups',
-    blurb: 'A velvety blended soup topped with seared mushrooms, crispy bacon bits, fresh parsley and a drizzle of olive oil.',
-    photo: 'photos/creamy-potato-mushroom-soup.jpg',
-    tags: ['soup', 'creamy', 'potato', 'mushroom', 'bacon', 'blended', 'cozy'],
+    blurb:
+      'A velvety blend of Yukon golds and sweet roasted garlic, topped with seared mushrooms, crispy bacon bits and a drizzle of truffle oil.',
+    totalMinutes: 60,
+    photo: 'photos/roasted-garlic-potato-soup.jpg',
+    tags: ['soup', 'creamy', 'potato', 'roasted garlic', 'mushroom', 'bacon', 'truffle', 'blended', 'cozy'],
+    details: {
+      ingredients: [
+        {
+          title: 'Soup',
+          items: [
+            { amount: '4', item: 'Yukon Gold potatoes' },
+            { amount: '1 head', item: 'garlic' },
+            { amount: '1', item: 'shallot' },
+            { amount: '1 tbsp', item: 'vegan butter' },
+            { item: 'Better Than Bouillon, vegetable' },
+            { amount: '4 tbsp', item: 'Cashew Cream', recipe: 'cashew-cream-sauce' },
+            { amount: '2 tbsp', item: 'dairy-free Boursin, Garlic & Herb' },
+            { item: 'Vegan cheddar' },
+            { item: 'Vegan Parmesan' },
+          ],
+        },
+        {
+          title: 'Toppings',
+          items: [
+            { amount: '3', item: 'mushrooms' },
+            { amount: '1 slice', item: 'Unreal bacon, crumbled' },
+            { item: 'Truffle oil' },
+            { item: 'Parsley' },
+          ],
+        },
+      ],
+      steps: [
+        'Roast the head of garlic: slice off the top, drizzle with oil, wrap in foil, and roast at 400°F until soft and golden, about 40 minutes.',
+        'Meanwhile, peel and chop 4 Yukon Gold potatoes, and dice the shallot.',
+        'Melt 1 tbsp butter in a pot and cook the shallot until translucent.',
+        'Add the potatoes, cover with water, and stir in the vegetable base. Simmer until the potatoes are fork-tender, about 15–20 minutes.',
+        'Squeeze the roasted garlic into the pot. Add 4 tbsp cashew cream, 2 tbsp Boursin, and the cheddar and Parmesan, then blend until smooth with an immersion blender.',
+        'Slice the mushrooms and sear them in a pan until browned. Crisp up the slice of Unreal bacon, then crumble it.',
+        'Ladle the soup into bowls and top with the mushrooms, bacon crumbles, a drizzle of truffle oil, and chopped parsley.',
+      ],
+    },
   },
   {
     slug: 'chicken-noodle-soup',
