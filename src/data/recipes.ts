@@ -630,6 +630,22 @@ export const recipes: Recipe[] = [
     tags: ['ramen', 'noodles', 'spicy', 'soup', 'japanese'],
   },
   {
+    slug: 'creamy-potato-mushroom-soup',
+    name: 'Creamy Potato & Mushroom Soup',
+    category: 'Soups',
+    blurb: 'A velvety blended soup topped with seared mushrooms, crispy bacon bits, fresh parsley and a drizzle of olive oil.',
+    photo: 'photos/creamy-potato-mushroom-soup.jpg',
+    tags: ['soup', 'creamy', 'potato', 'mushroom', 'bacon', 'blended', 'cozy'],
+  },
+  {
+    slug: 'chicken-noodle-soup',
+    name: 'Chicken Noodle Soup',
+    category: 'Soups',
+    blurb: 'Plant-based chicken, little ditalini noodles, carrots, celery and mushrooms in a golden, herby broth.',
+    photo: 'photos/chicken-noodle-soup.jpg',
+    tags: ['soup', 'chicken', 'noodles', 'pasta', 'carrot', 'celery', 'mushroom', 'cozy'],
+  },
+  {
     slug: 'filet-mignon-caesar-salad',
     name: 'Filet Mignon & Caesar Salad',
     category: 'Mains',
