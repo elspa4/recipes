@@ -529,6 +529,7 @@ export const recipes: Recipe[] = [
             { amount: '1 tbsp', item: 'soy sauce' },
             { item: 'Garlic salt and any other seasonings you like' },
             { amount: '1 tbsp', item: 'cornstarch' },
+            { amount: '½ tsp', item: 'baking soda' },
             { amount: '1 tbsp', item: 'olive oil' },
           ],
         },
@@ -553,7 +554,7 @@ export const recipes: Recipe[] = [
           title: 'Crispy tofu',
           steps: [
             'Cube 1 block of tofu into blocks. Bring a pot of salted water to a boil, and add the tofu blocks for 5 minutes. Take out the blocks and let them drip dry on a rack.',
-            "Toss the tofu in 1 tbsp soy sauce and some seasonings. You won't need as much since you boiled it in salted water. Then toss in 1 tbsp cornstarch and 1 tbsp oil, and throw it in the air fryer at 400°F for about 15 minutes, shaking halfway through.",
+            "Toss the tofu in 1 tbsp soy sauce and some seasonings. You won't need as much since you boiled it in salted water. Then toss in 1 tbsp cornstarch, ½ tsp baking soda, and 1 tbsp oil, and throw it in the air fryer at 400°F for about 10 minutes, shaking halfway through.",
           ],
         },
         {
