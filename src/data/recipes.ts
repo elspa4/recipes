@@ -527,13 +527,13 @@ export const recipes: Recipe[] = [
           items: [
             { amount: '½ block (7 oz)', item: 'firm tofu' },
             { item: 'Salt, for the water' },
-            { amount: '1 tbsp', item: 'soy sauce' },
+            { amount: '1½ tsp', item: 'soy sauce' },
             { item: 'Garlic powder' },
             { item: 'MSG' },
             { item: 'Cayenne pepper' },
-            { amount: '1 tbsp', item: 'cornstarch' },
-            { amount: '½ tsp', item: 'baking soda' },
-            { amount: '1 tbsp', item: 'olive oil' },
+            { amount: '1½ tsp', item: 'cornstarch' },
+            { amount: '¼ tsp', item: 'baking soda (don’t skip it!)' },
+            { amount: '1½ tsp', item: 'olive oil' },
           ],
         },
         {
@@ -557,7 +557,7 @@ export const recipes: Recipe[] = [
           title: 'Crispy tofu',
           steps: [
             'Cube ½ block of tofu into blocks. Bring a pot of salted water to a boil, and add the tofu blocks for 5 minutes. Take out the blocks and let them drip dry on a rack.',
-            "Toss the tofu in 1 tbsp soy sauce, garlic powder, MSG, and cayenne pepper. You won't need as much since you boiled it in salted water. Then toss in 1 tbsp cornstarch, ½ tsp baking soda, and 1 tbsp oil, and throw it in the air fryer at 400°F for about 10 minutes, shaking halfway through.",
+            "Toss the tofu in 1½ tsp soy sauce, garlic powder, MSG, and cayenne pepper. You won't need as much since you boiled it in salted water. Then toss in 1½ tsp cornstarch, ¼ tsp baking soda (don’t skip it, it’s what makes the tofu extra crispy), and 1½ tsp oil, and throw it in the air fryer at 400°F for about 10 minutes, shaking halfway through.",
           ],
         },
         {
