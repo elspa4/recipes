@@ -612,8 +612,8 @@ export const recipes: Recipe[] = [
       steps: [
         'Drain 1 can of chickpeas and dry them. Chop 1/3 onion, 4 cloves of garlic, and the parsley.',
         'Season the chickpeas with garlic salt, Old Bay, thyme, black pepper, and cayenne powder. Toss them in a pan until browned, usually about 6–8 minutes.',
-        'Remove from the pan and toss with vegan Parmesan. Add to an air fryer or oven and broil for 3–5 minutes, watching carefully so you don’t burn them. You don’t want them to be crispy and crunchy, but you do want them to pick up this amazing texture and bind with the cheese.',
-        'Meanwhile, cook and drain 4 oz mini farfalle.',
+        'Start cooking 4 oz mini farfalle, and drain it once it’s done.',
+        'Remove the chickpeas from the pan and toss with vegan Parmesan. Add to an air fryer or oven and broil for 3–5 minutes, watching carefully so you don’t burn them. You don’t want them to be crispy and crunchy, but you do want them to pick up this amazing texture and bind with the cheese.',
         'Add the onion to the pan and cook until clear. Add 2 cups spinach, season with garlic salt and paprika, and cook until wilted.',
         'Add the garlic and cook until fragrant, then melt in 1 tbsp butter.',
         'Deglaze with ¼ cup white wine. Add ½ cup water, ½ tbsp bouillon, ½ cup cashew cream, 1½ tbsp lemon juice, and 1 tbsp capers.',
